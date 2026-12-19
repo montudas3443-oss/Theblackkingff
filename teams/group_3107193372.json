@@ -1,0 +1,56 @@
+{
+  "clan_id": "3107193372",
+  "region": "BD",
+  "group_id": "3107193372",
+  "created_at": 1797662535.7061782,
+  "accounts": [
+    {
+      "uid": "8587084698",
+      "password": "007C8E27363B91A45B2AE7315EDF862DCDF984BC3B54761C7E76DF5056E07BB9",
+      "account_id": "19478543291",
+      "nickname": "JXE_P39A9",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQ3ODU0MzI5MSwibmlja25hbWUiOiJlejF3WjJrTFdpSmIiLCJub3RpX3JlZ2lvbiI6IkJEIiwibG9ja19yZWdpb24iOiJCRCIsImV4dGVybmFsX2lkIjoiMDM5YjdlYmNlM2RlMzVlZDVlMThiZGY0ZjcyMDc4ZjAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTM1LjMiLCJjbGllbnRfdmVyc2lvbl9jb2RlIjoiMjAxOTEyMTQ4OSIsImVtdWxhdG9yX3Njb3JlIjowLCJpc19lbXVsYXRvciI6ZmFsc2UsImNvdW50cnlfY29kZSI6IkJEIiwiZXh0ZXJuYWxfdWlkIjo4NTg3MDg0Njk4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjU2IiwiZXhwIjoxNzk3NjkxMjcxfQ.ajSHpCerA_5Q2JIss6ZRP-zeTE8SsSP8sZNY1g7V914",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "148.222.66.132:39698",
+      "informational_addrs": "202.81.106.97:39800",
+      "server_time": 1797662471,
+      "aes_ak": "4a3ab19d5f2d6d7e0e380002000c1006",
+      "iv_i": "571db0f77e7f7f6f3a21123020300900",
+      "release_version": "OB56",
+      "client_version": "1.135.3",
+      "client_version_code": "2019121489"
+    },
+    {
+      "uid": "8587084953",
+      "password": "8922D00E1EEAF42BC2C409EF5E09CDFB8ACE54F0C930E3F521770531903F7D9E",
+      "account_id": "19478543939",
+      "nickname": "JXE_F9993",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQ3ODU0MzkzOSwibmlja25hbWUiOiJlejF3WjM4QldscFIiLCJub3RpX3JlZ2lvbiI6IkJEIiwibG9ja19yZWdpb24iOiJCRCIsImV4dGVybmFsX2lkIjoiMzM0OWQxNDgzYjM1MmQ4N2EzNTgzNzY5ZmVkYWY5MTYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTM1LjMiLCJjbGllbnRfdmVyc2lvbl9jb2RlIjoiMjAxOTEyMTQ4OSIsImVtdWxhdG9yX3Njb3JlIjowLCJpc19lbXVsYXRvciI6ZmFsc2UsImNvdW50cnlfY29kZSI6IkJEIiwiZXh0ZXJuYWxfdWlkIjo4NTg3MDg0OTUzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjU2IiwiZXhwIjoxNzk3NjkxMjc0fQ.QrQZdzN6QzBPpog6RXfisNrirJTn_mP72cayPBzvT7I",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.16:39698",
+      "informational_addrs": "202.81.106.96:39800",
+      "server_time": 1797662474,
+      "aes_ak": "e397d4a35ffe6d774308014011455236",
+      "iv_i": "feb0d5c93eff5b771201302010714430",
+      "release_version": "OB56",
+      "client_version": "1.135.3",
+      "client_version_code": "2019121489"
+    },
+    {
+      "uid": "8587084842",
+      "password": "C8BDF989A18E082897BBD3D420D8298DA390990F151E0929F0D6F192C11C28A0",
+      "account_id": "19478543452",
+      "nickname": "JXE_KBNJ2",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQ3ODU0MzQ1Miwibmlja25hbWUiOiJlejF3WjNKNkxTbFEiLCJub3RpX3JlZ2lvbiI6IkJEIiwibG9ja19yZWdpb24iOiJCRCIsImV4dGVybmFsX2lkIjoiMDIyMzMyNjZhYzQyOTBiZjg0M2E0MmMxYzhjYWQ2M2YiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTM1LjMiLCJjbGllbnRfdmVyc2lvbl9jb2RlIjoiMjAxOTEyMTQ4OSIsImVtdWxhdG9yX3Njb3JlIjowLCJpc19lbXVsYXRvciI6ZmFsc2UsImNvdW50cnlfY29kZSI6IkJEIiwiZXh0ZXJuYWxfdWlkIjo4NTg3MDg0ODQyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjU2IiwiZXhwIjoxNzk3NjkxMjcyfQ.LIhyeulYGr3Ps066exIU4fe4IS_YgU1vwdTcJlw4ZoM",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.103:39698",
+      "informational_addrs": "202.81.106.81:39800",
+      "server_time": 1797662472,
+      "aes_ak": "f490d6affdbc6ddb0900000041090000",
+      "iv_i": "e9b7d7c5fcff5ffb2801002000110900",
+      "release_version": "OB56",
+      "client_version": "1.135.3",
+      "client_version_code": "2019121489"
+    }
+  ]
+}
