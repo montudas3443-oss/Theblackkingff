@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BLACK KING GLORY — Sign In</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,sans-serif}
+html,body{min-height:100%;background:#0d0708;color:#eeeeee}
+body{
+    background:
+        radial-gradient(ellipse 80% 60% at 20% 0%, rgba(251,81,118,.10), transparent 55%),
+        radial-gradient(ellipse 70% 50% at 80% 100%, rgba(250,79,103,.06), transparent 55%),
+        #050505;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;
+}
+.card{
+    width:100%;max-width:400px;padding:36px 30px;border-radius:18px;
+    background:linear-gradient(180deg,#1a0e10,#0e0809);
+    border:1px solid #281619;
+    box-shadow:0 30px 80px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.02);
+}
+.logo-row{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.logo-box{
+    width:52px;height:52px;border-radius:14px;
+    background:linear-gradient(135deg,#fb5176,#f9063b);
+    display:flex;align-items:center;justify-content:center;
+    font-size:24px;color:#000000;box-shadow:0 0 30px rgba(251,81,118,.4);
+}
+.brand-name{font-family:Orbitron,sans-serif;font-size:20px;font-weight:900;letter-spacing:2px;color:#ffffff}
+.brand-sub{color:#666666;font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-top:3px}
+.tabs{display:flex;gap:6px;padding:4px;border-radius:12px;background:#0d0708;border:1px solid #221215;margin-bottom:20px}
+.tab{flex:1;padding:11px;border:0;background:transparent;color:#666666;font-size:12px;font-weight:800;letter-spacing:1.5px;border-radius:9px;cursor:pointer;text-transform:uppercase;transition:.2s}
+.tab.active{color:#000000;background:linear-gradient(90deg,#fb5176,#f9063b);box-shadow:0 4px 20px rgba(251,81,118,.3)}
+.field{position:relative;margin-bottom:12px}
+.field i{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#444444;font-size:14px}
+.field input{width:100%;padding:14px 16px 14px 42px;border-radius:11px;border:1px solid #281619;background:#140a0c;color:#ffffff;font-size:14px;outline:none;transition:.2s}
+.field input:focus{border-color:#fb5176;box-shadow:0 0 0 3px rgba(251,81,118,.1)}
+.btn{width:100%;margin-top:6px;padding:15px;border:0;border-radius:11px;cursor:pointer;font-size:13px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#000000;background:linear-gradient(90deg,#fb5176,#f9063b);box-shadow:0 10px 30px rgba(251,81,118,.25);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(251,81,118,.4)}
+.err{min-height:16px;text-align:center;margin-top:10px;color:#fb517c;font-size:12px;font-weight:700}
+.foot{margin-top:22px;padding-top:16px;border-top:1px solid #221215;text-align:center;color:#444444;font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+#confirm-field{display:none}
+/* Smoky black and warm bone sign-in */
+:root{--smoke:#1a0508;--olive:#592e35;--bone:#fb99ae;--floral:#fdf6f8}
+html,body{background:radial-gradient(ellipse at 12% 8%,rgba(89,46,53,.5),transparent 43%),radial-gradient(ellipse at 92% 92%,rgba(207,23,55,.18),transparent 38%),linear-gradient(145deg,#1a0508,#2b171a 55%,#20090d);color:var(--floral)}
+.card{max-width:430px;padding:38px 34px;border-radius:24px;background:linear-gradient(145deg,rgba(89,46,53,.58),rgba(34,10,14,.9));border:1px solid rgba(251,153,174,.22);box-shadow:0 32px 90px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.08);backdrop-filter:blur(22px);animation:loginIn .6s cubic-bezier(.2,.8,.2,1) both}
+.logo-box{background:linear-gradient(135deg,#ea4562,#fb99ae);color:#20090d;box-shadow:0 10px 30px rgba(234,69,98,.24)}.brand-name{color:#fdf6f8}.brand-sub{color:#f97892}
+.tabs{background:rgba(26,5,8,.52);border-color:rgba(251,153,174,.17)}.tab{color:#e08191}.tab.active{color:#20090d;background:linear-gradient(110deg,#ea4562,#fb99ae);box-shadow:0 5px 18px rgba(234,69,98,.2)}
+.field i{color:#ec5573}.field input{background:rgba(26,5,8,.62);border-color:rgba(251,153,174,.2);color:#fdf6f8}.field input::placeholder{color:#b25e6c}.field input:focus{border-color:#ea4562;box-shadow:0 0 0 3px rgba(234,69,98,.13)}
+.btn{color:#20090d;background:linear-gradient(110deg,#ea4562,#fb99ae);box-shadow:0 10px 28px rgba(234,69,98,.19)}.btn:hover{box-shadow:0 14px 36px rgba(234,69,98,.28)}.foot{border-color:rgba(251,153,174,.16);color:#d9677a}
+@keyframes loginIn{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+@media(max-width:480px){.card{padding:30px 23px;border-radius:21px}}
+/* Shared espresso / olive / emerald / violet palette */
+:root{--olive:#ca163c;--gold:#ec5875;--gold-light:#fa849b;--emerald:#ea4756;--violet:#fa8d8c;--espresso:#180408}
+html,body{background:radial-gradient(ellipse at 13% 5%,rgba(217,24,63,.2),transparent 42%),radial-gradient(ellipse at 87% 90%,rgba(229,29,25,.11),transparent 36%),linear-gradient(145deg,#140407,#21090e 55%,#140407);color:#f4dbe0}
+.card{background:linear-gradient(145deg,rgba(55,16,24,.84),rgba(26,5,9,.95));border-color:rgba(250,145,166,.18);box-shadow:0 32px 90px rgba(0,0,0,.52),inset 0 1px rgba(247,229,232,.07);backdrop-filter:blur(24px)}.logo-box{background:linear-gradient(140deg,#4e1622,#ca163c 62%,#ec5875);color:#f4dbe0;box-shadow:0 10px 30px rgba(231,40,79,.2)}.brand-name{color:#f4dbe0}.brand-sub{color:#ec5877}
+.tabs{background:rgba(15,3,5,.58);border-color:rgba(250,145,166,.15)}.tab{color:#e93d60}.tab.active{color:#240a10;background:linear-gradient(110deg,#e6224b,#ee6580);box-shadow:0 5px 18px rgba(230,33,74,.2)}.field i{color:#ec5877}.field input{background:rgba(15,3,5,.72);border-color:rgba(250,145,166,.16);color:#f4dbe0}.field input:focus{border-color:#ec5875;box-shadow:0 0 0 3px rgba(236,88,117,.12)}.btn{background:linear-gradient(110deg,#a81333,#e6224b 56%,#ee6580);color:#240a10;box-shadow:0 10px 28px rgba(230,33,74,.18)}.btn:hover{box-shadow:0 14px 36px rgba(230,33,74,.28)}.foot{border-color:rgba(250,145,166,.14);color:#e93d60}.err{color:#fa7d9b}
+.logo-box{overflow:hidden;background:#0c0204}.logo-box img{display:block;width:100%;height:100%;object-fit:contain;padding:1px;background:#0c0204}
+:root{--legacy-cyan:#e93a46;--legacy-blue:#f9777b;--accent-violet:#fa8d8c}
+html,body{background:radial-gradient(ellipse at 84% 13%,rgba(232,48,54,.12),transparent 32%),radial-gradient(ellipse at 9% 86%,rgba(220,24,38,.08),transparent 30%),radial-gradient(ellipse at 87% 90%,rgba(229,29,25,.11),transparent 36%),radial-gradient(ellipse at 13% 5%,rgba(217,24,63,.2),transparent 42%),linear-gradient(145deg,#140407,#21090e 55%,#140407)}
+.card{border-color:rgba(250,145,166,.18);box-shadow:0 32px 90px rgba(0,0,0,.52),inset 0 1px rgba(247,229,232,.07),0 0 36px rgba(233,58,70,.035)}.logo-box{overflow:hidden;background:#0c0204}.logo-box img{display:block;width:100%;height:100%;object-fit:contain;padding:1px;background:#0c0204}
+.tab.active{background:linear-gradient(105deg,#a81333,#e6224b 38%,#ec5875 64%,#e62130 100%)}.btn{background:linear-gradient(105deg,#a81333 0%,#e6224b 32%,#ec5875 58%,#e62130 82%,#f9777b 100%);box-shadow:0 10px 28px rgba(230,33,74,.18),0 0 24px rgba(233,58,70,.07)}.field input:focus{border-color:#e93a46;box-shadow:0 0 0 3px rgba(233,58,70,.12)}.logo-box{box-shadow:0 10px 30px rgba(231,40,79,.2),0 0 22px rgba(250,141,140,.09)}.foot{border-color:rgba(233,58,70,.14)}
+:root{--bg:#1a0508;--panel:#2b171a;--olive:#592e35;--bone:#fb99ae;--floral:#fdf6f8;--line:rgba(251,153,174,.2)}
+html,body{background:radial-gradient(ellipse at 14% 6%,rgba(89,46,53,.34),transparent 42%),radial-gradient(ellipse at 90% 90%,rgba(251,153,174,.08),transparent 34%),linear-gradient(145deg,#1a0508,#270b10 56%,#1a0508);color:#fdf6f8}
+.card{background:linear-gradient(145deg,rgba(89,46,53,.38),rgba(36,10,15,.96));border-color:rgba(251,153,174,.2);box-shadow:0 32px 90px rgba(0,0,0,.52),inset 0 1px rgba(253,246,248,.06)}.logo-box{background:#1a0508;box-shadow:0 10px 30px rgba(251,153,174,.13)}.logo-box img{object-fit:cover;object-position:center 48%;padding:0;transform:scale(1.06)}.brand-name{color:#fdf6f8}.brand-sub,.foot{color:#fa7d97}.tabs{background:rgba(26,5,8,.65);border-color:rgba(251,153,174,.18)}.tab{color:#db6e80}.tab.active{color:#1a0508;background:linear-gradient(135deg,#fb99ae,#fdf6f8);box-shadow:0 5px 18px rgba(251,153,174,.17)}.field i{color:#fa7d97}.field input{background:rgba(26,5,8,.82);border-color:rgba(251,153,174,.2);color:#fdf6f8}.field input:focus{border-color:#fb99ae;box-shadow:0 0 0 3px rgba(251,153,174,.12)}.btn{background:linear-gradient(135deg,#fb99ae,#fdf6f8);color:#1a0508;box-shadow:0 10px 28px rgba(251,153,174,.18)}.btn:hover{box-shadow:0 14px 36px rgba(251,153,174,.25)}.foot{border-color:rgba(251,153,174,.16)}
+/* Unified smoky glass button finish */
+button, input[type="button"], input[type="submit"] {
+  background: linear-gradient(135deg, rgba(251,153,174,.13), rgba(89,46,53,.34)) !important;
+  color: #fdf6f8;
+  border: 1px solid rgba(253,246,248,.22) !important;
+  box-shadow: inset 0 1px 0 rgba(253,246,248,.12), 0 8px 22px rgba(0,0,0,.18);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  transition: transform .22s ease, background .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+button:hover:not(:disabled), input[type="button"]:hover, input[type="submit"]:hover {
+  background: linear-gradient(135deg, rgba(253,246,248,.2), rgba(251,153,174,.16)) !important;
+  border-color: rgba(253,246,248,.43) !important;
+  box-shadow: inset 0 1px 0 rgba(253,246,248,.2), 0 10px 28px rgba(251,153,174,.12);
+  transform: translateY(-1px);
+}
+button:active:not(:disabled), input[type="button"]:active, input[type="submit"]:active { transform: translateY(0) scale(.98); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.btn-gold, .lg-btn, .launch-btn, .btn-restart, .notice-btn, .btn.primary {
+  background: linear-gradient(135deg, rgba(253,246,248,.9), rgba(251,153,174,.72)) !important;
+  color: #20090d !important;
+  border-color: rgba(253,246,248,.72) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.72), 0 9px 26px rgba(251,153,174,.17);
+}
+.btn-violet, .btn-stop, .btn-squad, .nav-btn, .tab, .copy, .copy-small, .password-toggle, .btn-act, .btn-details, .btn-delete, .btn-danger, .btn.danger {
+  background: linear-gradient(135deg, rgba(89,46,53,.46), rgba(26,5,8,.62)) !important;
+  color: #fdf6f8;
+}
+.btn-delete, .btn-danger, .btn.danger { border-color: rgba(234,69,108,.38) !important; color: #fa93ab; }
+/* Clear, high-contrast login controls */
+.tabs{gap:8px;padding:5px;background:rgba(14,8,9,.9);border:1px solid rgba(251,153,174,.3);box-shadow:inset 0 1px 5px rgba(0,0,0,.5)}
+.tabs .tab{min-height:42px;border-radius:9px!important;background:rgba(89,46,53,.24)!important;border:1px solid rgba(251,153,174,.32)!important;color:#f0ccd3!important;box-shadow:none!important;letter-spacing:1.2px;font-size:11px}
+.tabs .tab:hover{background:rgba(251,153,174,.14)!important;border-color:rgba(253,246,248,.55)!important;color:#fdf6f8!important;transform:translateY(-1px)}
+.tabs .tab.active{background:linear-gradient(135deg,#fdf6f8,#fb99ae)!important;border-color:#fdf6f8!important;color:#20090d!important;box-shadow:0 4px 16px rgba(251,153,174,.24),inset 0 1px rgba(255,255,255,.8)!important}
+form .btn#submit-btn{min-height:50px;margin-top:12px;border:1px solid rgba(253,246,248,.86)!important;border-radius:12px;background:linear-gradient(135deg,#fdf6f8 0%,#fb99ae 58%,#ef738c 100%)!important;color:#20090d!important;font-size:13px;font-weight:900;letter-spacing:1.5px;box-shadow:0 10px 26px rgba(251,153,174,.2),inset 0 1px rgba(255,255,255,.9)!important}
+form .btn#submit-btn:hover{background:linear-gradient(135deg,#ffffff 0%,#fcbac8 58%,#fb99ae 100%)!important;box-shadow:0 13px 32px rgba(251,153,174,.3),inset 0 1px rgba(255,255,255,.95)!important;transform:translateY(-2px)}
+form .btn#submit-btn i{margin-right:7px}
+/* Brighter, lively smoky-olive login theme */
+body{background:radial-gradient(ellipse at 18% 10%,rgba(233,52,88,.34),transparent 42%),radial-gradient(ellipse at 84% 82%,rgba(251,153,174,.16),transparent 35%),radial-gradient(ellipse at 68% 8%,rgba(249,115,139,.12),transparent 28%),linear-gradient(145deg,#20090d,#3b1119 52%,#20090d);background-size:150% 150%;animation:loginGlow 18s ease-in-out infinite alternate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,rgba(251,153,174,.08),transparent 55%);animation:loginHalo 8s ease-in-out infinite alternate}
+.card{background:linear-gradient(145deg,rgba(89,46,53,.67),rgba(46,13,19,.94));border-color:rgba(253,246,248,.3);box-shadow:0 32px 90px rgba(0,0,0,.42),inset 0 1px rgba(253,246,248,.13),0 0 42px rgba(251,153,174,.07)}
+.logo-box{border:1px solid rgba(253,246,248,.42);box-shadow:0 0 25px rgba(251,153,174,.2)}
+.field input{background:rgba(26,5,8,.74);border-color:rgba(251,153,174,.32)}.field input:focus{border-color:#fdf6f8;box-shadow:0 0 0 3px rgba(251,153,174,.2),0 0 18px rgba(251,153,174,.1)}
+.foot{color:#fb99ae;border-color:rgba(253,246,248,.2)}
+@keyframes loginGlow{from{background-position:0% 0%}to{background-position:100% 100%}}@keyframes loginHalo{from{opacity:.45;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}
+/* Smoky-black card surfaces */
+.card{background:linear-gradient(145deg,#2b171a 0%,#20090d 54%,#1a0508 100%)!important;border-color:rgba(251,153,174,.3);box-shadow:0 32px 90px rgba(0,0,0,.58),inset 0 1px rgba(253,246,248,.11),0 0 34px rgba(251,153,174,.045)}
+/* Mobile login layout */
+@media(max-width:600px){
+  body{min-height:100svh;padding: max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom))}
+  .card{width:min(100%,430px);padding:clamp(24px,7vw,32px) clamp(18px,6vw,26px);border-radius:22px}
+  .logo-row{gap:11px;margin-bottom:22px}.logo-box{width:48px;height:48px;flex:0 0 48px;border-radius:14px}
+  .brand-name{font-size:clamp(17px,5vw,20px);letter-spacing:1.2px}.brand-sub{font-size:9px;letter-spacing:1.4px}
+  .tabs{gap:7px;margin-bottom:18px}.tabs .tab{min-height:46px;padding:10px 8px;font-size:11px}
+  .field{margin-bottom:11px}.field input{min-height:48px;font-size:16px}
+  form .btn#submit-btn{min-height:52px;margin-top:10px}
+  .foot{margin-top:19px;padding-top:14px;font-size:9px;letter-spacing:1.15px}
+}
+</style>
+
+
+
+<style id="bk-red-black-final">
+/* ===== THE BLACK KING GLORY — Red + Black final theme ===== */
+:root{
+ --bg:#070404;--card:#0f0a0c;--panel:#0f0a0c;
+ --line:rgba(255,45,65,.22);--line2:rgba(255,45,65,.42);
+ --gold:#ff2d46;--gold2:#ff5a6e;--bone:#ff8a98;
+ --green:#ff3b52;--green2:#d4122f;--cyan:#ff4b60;--amber:#ff4b60;--red:#ff2d46;
+ --text:#fff1f3;--dim:#e2b4bb;--muted:#a06a73;
+ --rb-red:#e0132f;--rb-red-hi:#ff3b52;--rb-red-lo:#8f0018;
+}
+/* ---- scrolling fix ---- */
+html{height:auto!important;min-height:100%!important;overflow-x:hidden!important;overflow-y:auto!important;
+ overscroll-behavior:auto!important;scroll-behavior:auto}
+body{position:static!important;height:auto!important;max-height:none!important;min-height:100vh;
+ overflow:visible!important;touch-action:auto!important;overscroll-behavior:auto!important;
+ padding-bottom:calc(110px + env(safe-area-inset-bottom))!important;
+ background:radial-gradient(ellipse at 10% 0%,rgba(190,0,30,.26),transparent 42%),
+  radial-gradient(ellipse at 92% 85%,rgba(255,25,55,.14),transparent 38%),
+  linear-gradient(160deg,#050303,#12080b 55%,#070404) fixed!important;
+ color:var(--text)!important}
+.shell,.wrap,.content,.page-content,.main-content,.tab-page{height:auto!important;max-height:none!important;overflow:visible!important}
+.guild-card,.card,.clan-hero,.clan-map-wrap,.glory-chart-card,.gc-bot-tile{contain:none!important}
+/* hidden overlays must never catch touches */
+.premium-load:not(.active),.KING-pop-bg:not(.active),.modal-bg:not(.active),.notice-modal-bg:not(.active){pointer-events:none!important;display:none!important}
+.premium-load:not(.active){display:grid!important;visibility:hidden}
+.modal-bg.active,.notice-modal-bg.active,.KING-pop-bg.active{overflow-y:auto!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.modal,.notice-modal,.launch-modal-box{max-height:calc(100svh - 24px)!important;overflow-y:auto!important}
+.nav{position:fixed!important;bottom:0!important}
+@media(max-width:768px){html,body{overscroll-behavior-y:auto!important}}
+
+/* ---- surfaces ---- */
+.topbar,.nav,.admin-nav{background:linear-gradient(180deg,rgba(24,8,12,.98),rgba(6,6,8,.98))!important;border-color:rgba(255,45,65,.36)!important}
+.card,.stat-box,.guild-card,.buy-banner,.clan-hero,.clan-map-wrap,.glory-chart-card,.squad-toolbar,
+.modal,.notice-modal,.launch-modal-box,.KING-pop-card,.login-card,.profile-row,.gc-bot-tile,.premium-box{
+ background:linear-gradient(150deg,rgba(30,10,15,.98),rgba(10,5,6,.99))!important;
+ border:1px solid rgba(255,45,65,.32)!important;
+ box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 20px rgba(255,25,55,.07)!important}
+.modal-bg,.notice-modal-bg,.KING-pop-bg,.premium-load{background:rgba(4,2,3,.88)!important}
+.row{background:rgba(14,7,10,.8)!important;border-color:rgba(255,45,65,.2)!important}
+.row:hover{background:rgba(80,8,22,.4)!important;border-color:rgba(255,45,65,.4)!important}
+input,select,textarea,.admin-search{background:#0a0507!important;color:#fff1f3!important;border:1px solid rgba(255,45,65,.38)!important}
+input:focus,select:focus,textarea:focus{border-color:#ff3b52!important;box-shadow:0 0 0 3px rgba(255,45,65,.18)!important;outline:0}
+input::placeholder,textarea::placeholder{color:#a06a73!important}
+
+/* ---- buttons: every action button is red ---- */
+.btn,.btn-gold,.btn-violet,.btn.primary,.lg-btn,.launch-btn,.notice-btn,.lm-foot-btn,.KING-pop-btn.ok,
+.adm-chip-btn,.adm-sm,.copy,.squad-copy,.squad-download-btn,.sq-mini-btn,.ch-sync-btn,.ref,
+.gc-pill-btn,.gc-pill-btn.accent,.gc-pill-btn.emerald,.dtl-btn.accent,.dtl-bar-btn,.dtl-bar-btn.gold,
+.nav-btn.active,.sq-chip.active,.ftab.active,.tab.active,.adm-chip-btn.active,.adm-chip-btn.gold,.adm-chip-btn.emerald,.adm-sm.gold,.tb-avatar{
+ background:linear-gradient(135deg,#8f0018,#e0132f 55%,#ff3b52)!important;
+ border:1px solid rgba(255,110,125,.55)!important;color:#ffffff!important;
+ box-shadow:0 6px 18px rgba(224,19,47,.28),inset 0 1px rgba(255,255,255,.14)!important;opacity:1}
+.btn:hover:not(:disabled),.lg-btn:hover:not(:disabled),.launch-btn:hover:not(:disabled),.adm-chip-btn:hover,.adm-sm:hover,.copy:hover,
+.gc-pill-btn:hover,.sq-mini-btn:hover,.ch-sync-btn:hover{background:linear-gradient(135deg,#b3001f,#ff2d46 55%,#ff6478)!important;box-shadow:0 0 22px rgba(255,45,70,.38)!important}
+.launch-btn:disabled,.btn:disabled{opacity:.72!important;filter:none!important}
+.launch-btn.insufficient{background:linear-gradient(135deg,#3a0a12,#5c0f1c)!important;color:#ffb3bd!important}
+.nav-btn:not(.active),.sq-chip:not(.active),.ftab:not(.active),.tab:not(.active),.dtl-btn:not(.accent),
+.KING-pop-btn.cancel,.modal-close,.lm-x,.notice-x,.btn.small:not(.primary){
+ background:rgba(255,45,65,.08)!important;border:1px solid rgba(255,45,65,.32)!important;color:#ff7b8b!important;box-shadow:none!important}
+.nav-btn.active i,.nav-btn.active span{color:#ffffff!important}
+.danger,.btn-danger,.adm-sm.danger,.adm-chip-btn.danger,.gc-pill-btn.del-ic,.btn.danger{
+ background:linear-gradient(135deg,#4a0710,#a30a22)!important;border:1px solid rgba(255,90,110,.5)!important;color:#ffffff!important}
+.avatar-menu button{background:transparent!important;border:0!important;box-shadow:none!important;color:#ffc2c9!important}
+
+/* ---- text: headings, labels, numbers, icons = red ---- */
+h1,h2,h3,h4,.brand,.tb-brand span,.tb-name span,.lg-title span,.section-title,.card-title,.card-head h3,
+.stat-box .val,.val,.gc-name,.gi-glory-val,.gi-glory-sub,.row-code,.user-cred,.row-meta b,.intro-kicker,
+.pro-badge,.pro-badge span,.tb-pill span,.tb-pill,.map-clan-box .nm,.price,.credits,.credit-count,.coin-value,
+.fa-coins,.fa-crown,.fa-bolt,.fa-gem,.fa-trophy,.fa-star,.fa-ticket,.fa-ticket-alt,.tb-pill i,.pro-mark,.bb-ic i,
+.card-ic,.card-head i,.gc-kpi-cell .v,.gc-kpi-cell i,.accent,.highlight,.gold,.text-gold{color:#ff3b52!important}
+.tb-brand,.tb-name{color:#ffffff!important}
+.tb-pill{background:rgba(255,45,65,.1)!important;border:1px solid rgba(255,45,65,.45)!important}
+.tb-pill .dot{background:#ff3b52!important;box-shadow:0 0 8px #ff3b52!important}
+.fa-coins{filter:drop-shadow(0 0 6px rgba(255,45,65,.6))}
+label,.field label,.k,.dim,.muted,small,.subtitle,.description,.helper-text,.gc-id,.gc-kpi-cell .s,.nav-btn,.row-meta{color:#e2b4bb}
+.nav-btn:not(.active){color:#ff7b8b!important}
+p,.t2,.sub{color:#e9c3c9}
+a{color:#ff5a6e!important}
+/* icon tiles & avatars */
+.tb-logo,.tb-ic,.lg-ic,.card-ic,.bb-ic,.gc-avatar,.ch-avatar,.premium-orbit,.squad-bot-ic{
+ background:linear-gradient(145deg,#3a0610,#c9102a)!important;border-color:rgba(255,90,110,.55)!important;color:#ffffff!important;
+ box-shadow:0 0 22px rgba(255,35,60,.26)!important}
+.tb-logo img,.gc-avatar img.guild-emblem{background:#080506!important}
+/* coins / badges / chips / status */
+.badge,.pill,.credit-pill,.coin-pill,.tag,.profile-tag,.lm-st,.gc-badge{background:rgba(255,45,65,.12)!important;border:1px solid rgba(255,45,65,.45)!important;color:#ff6478!important}
+.pro-badge{background:linear-gradient(110deg,rgba(143,0,24,.5),rgba(255,45,65,.2))!important;border-color:rgba(255,90,110,.6)!important;color:#ffd3d8!important}
+/* progress bars */
+.progress,.bar,.progress-track,.lm-bar,.gc-thin-bar,.gcc-bar-track,.premium-progress{background:#2a0a12!important;border-color:rgba(255,45,65,.2)!important}
+.progress>*,.bar>*,.lm-bar i,.gc-thin-bar i,.gcc-bar-fill,.premium-progress i{background:linear-gradient(90deg,#8f0018,#ff3b52)!important}
+/* svg charts & map */
+svg [stroke]:not([stroke="none"]){stroke:#ff3b52}
+svg circle[fill]:not([fill="none"]),svg path[fill]:not([fill="none"]){fill:#ff3b52}
+/* scrollbars */
+*{scrollbar-color:#b0102a #0a0507}
+::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#b0102a;border-radius:8px}::-webkit-scrollbar-track{background:#0a0507}
+::selection{background:#e0132f;color:#ffffff}
+</style>
+<script id="bk-scroll-guard">
+/* safety: never leave the page scroll-locked */
+(function(){
+ function unlock(){
+  var open=document.querySelector('.modal-bg.active,.notice-modal-bg.active,.KING-pop-bg.active,.premium-load.active');
+  var b=document.body,h=document.documentElement;
+  if(!open){
+   ['overflow','position','height','top','width','touchAction'].forEach(function(p){ if(b.style[p]) b.style[p]=''; });
+   if(h.style.overflow==='hidden') h.style.overflow='';
+  }
+ }
+ setInterval(unlock,800);
+ document.addEventListener('visibilitychange',unlock);
+ window.addEventListener('pageshow',unlock);
+})();
+</script>
+
+</head>
+<body>
+<div class="card">
+    <div class="logo-row">
+        <div class="logo-box"><img src="/assets/guild-emblem.png" alt=""></div>
+        <div>
+            <div class="brand-name">THE BLACK KING GLORY</div>
+            <div class="brand-sub">Bot Control Panel</div>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <button class="tab active" onclick="switchTab('login',this)">Login</button>
+        <button class="tab" onclick="switchTab('register',this)">Sign Up</button>
+    </div>
+
+    <form onsubmit="submitForm(event)">
+        <div class="field"><i class="fa-solid fa-user"></i>
+            <input id="username" type="text" placeholder="Username" autocomplete="off" required>
+        </div>
+        <div class="field"><i class="fa-solid fa-lock"></i>
+            <input id="password" type="password" placeholder="Password" autocomplete="off" required>
+        </div>
+        <div class="field" id="confirm-field"><i class="fa-solid fa-lock"></i>
+            <input id="confirm" type="password" placeholder="Confirm Password" autocomplete="off">
+        </div>
+        <div id="err" class="err"></div>
+        <button class="btn" type="submit" id="submit-btn">
+            <i class="fa-solid fa-right-to-bracket"></i> Sign In
+        </button>
+    </form>
+
+    <div class="foot">THE BLACK KING GLORY SYSTEM</div>
+</div>
+
+<script>
+let mode = "login";
+
+function switchTab(m, btn){
+    mode = m;
+    document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("submit-btn").innerHTML = m === "login"
+        ? '<i class="fa-solid fa-right-to-bracket"></i> Sign In'
+        : '<i class="fa-solid fa-user-plus"></i> Create Account';
+    document.getElementById("confirm-field").style.display = m === "register" ? "block" : "none";
+    document.getElementById("err").innerText = "";
+    document.getElementById("confirm").value = "";
+}
+
+async function submitForm(e){
+    e.preventDefault();
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value;
+    const err = document.getElementById("err");
+    err.innerText = "";
+
+    if(mode === "register"){
+        const confirm = document.getElementById("confirm").value;
+        if(password !== confirm){
+            err.innerText = "❌ Password doesn't match!";
+            return;
+        }
+    }
+
+    try{
+        const r = await fetch("/api/auth/" + mode, {
+            method:"POST", headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({username, password})
+        });
+        const d = await r.json();
+        if(d.ok){
+            if(mode === "register"){
+                const r2 = await fetch("/api/auth/login", {
+                    method:"POST", headers:{"Content-Type":"application/json"},
+                    body: JSON.stringify({username, password})
+                });
+                const d2 = await r2.json();
+                if(d2.ok){ location.href = "/dashboard"; return; }
+            } else {
+                location.href = "/dashboard"; return;
+            }
+        }
+        err.innerText = d.error || "Failed";
+    }catch(ex){ err.innerText = "Network error"; }
+}
+</script>
+
+
+</body>
+</html>
